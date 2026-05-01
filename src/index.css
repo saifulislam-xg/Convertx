@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0f0f0f;
+  --color-card: #171717;
+  --color-muted: #737373;
+  --color-border: #2a2a2a;
+  --radius-lg: 0.75rem;
+}
+
+@layer base {
+  body {
+    @apply bg-[#0f0f0f] text-neutral-100 antialiased;
+    margin: 0;
+    min-height: 100dvh;
+  }
+  #root {
+    min-height: 100dvh;
+  }
+}
+
+@layer utilities {
+  .toast-enter {
+    animation: toast-in 0.35s ease-out both;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 12px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
