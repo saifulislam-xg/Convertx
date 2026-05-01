@@ -12,7 +12,6 @@ import {
 
 const BKASH_NUMBER = '01919142211'
 const NAGAD_NUMBER = '01919142211'
-const SUPPORT_EMAIL = 'support@convertx.app'
 
 function CopyRow({ value, label }: { value: string; label: string }) {
   const [copied, setCopied] = useState(false)
@@ -97,12 +96,7 @@ export function SupportDialog({
 
         <p className="border-t border-neutral-800 pt-4 text-center text-sm text-neutral-500">
           After sending, you can email us at:{' '}
-          <a
-            href={`mailto:${SUPPORT_EMAIL}`}
-            className="text-violet-400 underline-offset-2 hover:underline"
-          >
-            {SUPPORT_EMAIL}
-          </a>
+          <span className="text-neutral-400">(your email here)</span>
         </p>
       </DialogContent>
     </Dialog>
